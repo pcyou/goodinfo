@@ -87,7 +87,7 @@ log "Build successful."
 #
 # NOTE: no `|| true` — a failed rsync must fail the deploy.
 rsync -avz --delete --exclude='ssl/' --exclude='log/' --no-perms --no-owner --no-group \
-    -e "ssh -i $KEY -p $REMOTE_PORT -o StrictHostKeyChecking=no" \
+    -e "ssh -i $KEY -p $REMOTE_PORT -o StrictHostKeyChecking=no -o ServerAliveInterval=30 -o ServerAliveCountMax=120" \
     "$BUILD_DIR/" ${REMOTE}:${REMOTE_DIR}/ >> "$LOG" 2>&1
 
 log "Files synced."
@@ -96,7 +96,7 @@ log "Files synced."
 # Dry-run comparison against the SAME immutable source: any reported difference
 # means remote != local build.
 DRIFT=$(rsync -ani --delete --exclude='ssl/' --exclude='log/' --no-perms --no-owner --no-group \
-    -e "ssh -i $KEY -p $REMOTE_PORT -o StrictHostKeyChecking=no" \
+    -e "ssh -i $KEY -p $REMOTE_PORT -o StrictHostKeyChecking=no -o ServerAliveInterval=30 -o ServerAliveCountMax=120" \
     "$BUILD_DIR/" ${REMOTE}:${REMOTE_DIR}/ 2>/dev/null | grep -vE '^\./$|^$' || true)
 if [ -n "$DRIFT" ]; then
     log "FATAL: remote drift detected after sync:"
