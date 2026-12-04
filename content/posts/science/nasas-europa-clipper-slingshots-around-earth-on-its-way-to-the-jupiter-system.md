@@ -9,8 +9,7 @@ tags:
 
 ## 事件概要
 
-<ol><li><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFhINF9OTHRTckV1VmJoaHBmbkdpZzgxNkxqNUxRZlBZWWtoeFNHRFY3c09MVUxfSWxXZ1VFMGtsVm9aZlRoRjJLdW9TTzNJOXc1QlhkMGFyTzZ2a045QUZSclFweUJaVG
-
+新闻详情请点击下方链接查看。
 **来源**: Google News  
 **链接**: https://news.google.com/rss/articles/CBMi2wFBVV95cUxPRFhINF9OTHRTckV1VmJoaHBmbkdpZzgxNkxqNUxRZlBZWWtoeFNHRFY3c09MVUxfSWxXZ1VFMGtsVm9aZlRoRjJLdW9TTzNJOXc1QlhkMGFyTzZ2a045QUZSclFweUJaVGdMOHlvbWRsVW5DQnVoZkZGLTJrNjlmT0hOUXVHV0lQaFNjSllBZGZFdlRDZXl4c1NxQ2VnSk9FQ3JjZnJ4bS1BX0hHRXJuTVhvcWt1SzY0Sm9rbE5MT0lnY3d6cGFSa3JEbkE3RjBjRmpvb0wtTHhoeTQ?oc=5
 

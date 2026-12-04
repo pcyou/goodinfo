@@ -10,7 +10,7 @@ tags:
 
 ## 事件概要
 
-<ol><li><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHQ3k4cncwQ3ZEQmVKWS1iT0dwZjV1MnVBcE52UmQtZUNtc1paaENxX3pPd2JVckZ1Z0QwQWo1Wk9DN0FrREd2dFJGQ3JQNzZFUzZ5Vi1B?oc=5" target="_blank">Ben
+Ben
 
 **来源**: Google News  
 **链接**: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBHQ3k4cncwQ3ZEQmVKWS1iT0dwZjV1MnVBcE52UmQtZUNtc1paaENxX3pPd2JVckZ1Z0QwQWo1Wk9DN0FrREd2dFJGQ3JQNzZFUzZ5Vi1B?oc=5
